@@ -1,0 +1,21 @@
+Build and create an uploadable bundle:
+
+npm run build
+# (Optional) zip the dist yourself or use the provided script)
+cd dist && zip -r ../fxhash-upload.zip *
+
+
+Upload fxhash-upload.zip (from dist/) to fxhash.
+If you want me to tweak the template (e.g., add trait enums, resolution scaling for print, or switch to instance mode), say the word.
+
+
+) Lock the seed locally (optional)
+
+If you want the same output every refresh while developing:
+
+Open src/fxhash.ts and replace the localSeed line with a constant, e.g.:
+
+const localSeed = 123456789; // fixed
+
+
+Now your dev output is stable until you change that number.

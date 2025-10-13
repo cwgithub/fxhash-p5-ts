@@ -1,0 +1,22 @@
+{
+	"name": "fxhash-p5-ts",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"typecheck": "tsc --noEmit -p tsconfig.json",
+		"build": "npm run typecheck && vite build",
+		"preview": "vite preview",
+		"zip": "npm run build && cd dist && zip -r ../fxhash-upload.zip *"
+	},
+	"dependencies": {
+		"p5": "^1.10.0"
+	},
+	"devDependencies": {
+		"@types/p5": "^1.7.6",
+		"typescript": "^5.6.3",
+		"vite": "^5.4.8",
+		"vite-plugin-checker": "^0.8.0"
+	}
+}
